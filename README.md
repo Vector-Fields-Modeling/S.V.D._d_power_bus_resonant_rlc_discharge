@@ -6,7 +6,7 @@ This component implements the analytical modeling and transient simulation for t
 
 The script renders a two-panel analytical figure covering energy storage and pulse delivery:
 * **Charging Phase $\(R_{\text{lim}} = 47\,\text{k}\Omega\), \(\tau = 10.34\,\text{s}\)$:** Tracks capacitor charging over a 50 $\text{s}$ interval up to $\>99\%$ of the rectified source potential (23.6 $\text{V}\)$, indicating the $1\tau\) \(63.2\%\)$ milestone and the 24.0 $\text{V}$ Zener protection limit.
-* **Resonant Discharge Phase in Coil $\(L_{\text{act}} = 22\,\text{mH}\)$:** Dual-axis plot over a 15 $\text{ms}$ window showing the underdamped capacitor voltage decay alongside the pulsed coil current $\(I_{L_{\text{act}}}(t)\)$ up to the zero-crossing half-period $\(\pi\sqrt{LC} \approx 6.9 \text{ms}\)$, where optical sensor S2 / freewheeling diodes interrupt current reversal.
+* **Resonant Discharge Phase in Coil $\(L_{\text{act}} = 22\,\text{mH}\)$:** Dual-axis plot over a 15 $\text{ms}$ window showing the underdamped capacitor voltage decay alongside the pulsed coil current $I_{L_{\text{act}}}(t)$ up to the zero-crossing half-period $\(\pi\sqrt{LC} \approx 6.9 \text{ms}\)$, where optical sensor S2 / freewheeling diodes interrupt current reversal.
 
 ## 🛠️ Technical Details & Specifications
 
