@@ -10,7 +10,7 @@ The script renders a two-panel analytical figure covering energy storage and pul
 
 ## 🛠️ Technical Details & Specifications
 
-* **Mathematical Foundations:** Solves the underdamped series RLC differential equation with damping factor $\(\alpha = R_{\text{coil}} / (2L_{\text{act}})\)$, natural frequency $\(\omega_0 = 1/\sqrt{L_{\text{act}} C_{\text{bank},2}}\)$, and damped frequency $\omega_d = \sqrt{\omega_0^2 - \alpha^2}$ accounting for parasitic coil and MOSFET resistance $R_{\text{DS(on)}} = 1.2 \Omega$.
+* **Mathematical Foundations:** Solves the underdamped series RLC differential equation with damping factor $\alpha = R_{\text{coil}} / (2L_{\text{act}})$, natural frequency $\omega_0 = 1/\sqrt{L_{\text{act}} C_{\text{bank},2}}$, and damped frequency $\omega_d = (\omega_0^2 - \alpha^2)^{1/2}$ accounting for parasitic coil and MOSFET resistance $R_{\text{DS(on)}} = 1.2\, \Omega$.
 * **Core Dependencies:** `numpy`, `matplotlib`.
 * **Execution Paradigm:** Generates high-resolution (`300 dpi`) dual-panel plots with synchronized twin y-axes (`twinx`) for voltage-current phase inspection.
 
