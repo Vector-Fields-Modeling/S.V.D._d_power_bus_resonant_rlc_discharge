@@ -1,6 +1,6 @@
-# Power Actuation Bus ($C_{\text{bank},2}$) — Charge and Resonant RLC Discharge Simulation
+# Power Actuation Bus $\(C_{\text{bank},2}\)$ — Charge and Resonant RLC Discharge Simulation
 
-This component implements the analytical modeling and transient simulation for the **24 V power actuation capacitor bank (\(C_{\text{bank},2}\))** in an ultra-high vacuum (UHV) environment. It characterizes slow RC energy accumulation and high-current underdamped RLC discharge pulses driving an inductive ferrite actuator coil.
+This component implements the analytical modeling and transient simulation for the **24 V power actuation capacitor bank $\(C_{\text{bank},2}\)$** in an ultra-high vacuum (UHV) environment. It characterizes slow RC energy accumulation and high-current underdamped RLC discharge pulses driving an inductive ferrite actuator coil.
 
 ## 📊 Visual Output
 
